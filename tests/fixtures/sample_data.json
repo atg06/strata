@@ -1,0 +1,2445 @@
+{
+ "meta": {
+  "repo_name": "ornek-proje",
+  "generated_at": "2026-12-17T10:00:00Z",
+  "first_commit": "2019-01-08T09:12:00Z",
+  "last_commit": "2024-12-02T17:40:00Z",
+  "commits": 890,
+  "authors": 5,
+  "files_alive": 16,
+  "lines_alive": 18420,
+  "version": "1.0.0"
+ },
+ "strata": [
+  {
+   "name": "Kuruluş Çağı",
+   "start": "2019-01-07",
+   "end": "2019-12-30",
+   "commits": 120,
+   "authors": [
+    "Ayşe Demir",
+    "Mehmet Kaya"
+   ],
+   "top_dirs": [
+    "src/core",
+    "docs"
+   ],
+   "intensity": 0.55
+  },
+  {
+   "name": "Büyük Genişleme",
+   "start": "2020-02-03",
+   "end": "2021-12-27",
+   "commits": 410,
+   "authors": [
+    "Ayşe Demir",
+    "Mehmet Kaya",
+    "Zeynep Arslan"
+   ],
+   "top_dirs": [
+    "src/api",
+    "src/db",
+    "src/ui"
+   ],
+   "intensity": 0.95
+  },
+  {
+   "name": "Sessiz Dönem",
+   "start": "2022-03-07",
+   "end": "2023-02-27",
+   "commits": 90,
+   "authors": [
+    "Mehmet Kaya"
+   ],
+   "top_dirs": [
+    "src/utils"
+   ],
+   "intensity": 0.25
+  },
+  {
+   "name": "Olgunluk",
+   "start": "2023-04-03",
+   "end": "2024-12-02",
+   "commits": 270,
+   "authors": [
+    "Ayşe Demir",
+    "Can Yıldız",
+    "Elif Şahin"
+   ],
+   "top_dirs": [
+    "tests",
+    "src/ui"
+   ],
+   "intensity": 0.6
+  }
+ ],
+ "weekly": [
+  {
+   "week": "2019-01-07",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2019-01-14",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-01-21",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2019-01-28",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2019-02-04",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2019-02-11",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2019-02-18",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-02-25",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2019-03-04",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2019-03-11",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-03-18",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-03-25",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-04-01",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-04-08",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-04-15",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2019-04-22",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-04-29",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2019-05-06",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2019-05-13",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-05-20",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-05-27",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2019-06-03",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-06-10",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-06-17",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2019-06-24",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-07-01",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-07-08",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-07-15",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-07-22",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-07-29",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-08-05",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2019-08-12",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-08-19",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-08-26",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2019-09-02",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2019-09-09",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2019-09-16",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-09-23",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2019-09-30",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2019-10-07",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2019-10-14",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-10-21",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-10-28",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-11-04",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2019-11-11",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2019-11-18",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2019-11-25",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-12-02",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2019-12-09",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2019-12-16",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2019-12-23",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2019-12-30",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2020-01-06",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2020-01-13",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2020-01-20",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2020-01-27",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2020-02-03",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2020-02-10",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2020-02-17",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2020-02-24",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2020-03-02",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2020-06-15",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2020-06-22",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2020-06-29",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2020-07-06",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2020-07-13",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2020-07-20",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2020-07-27",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2020-08-03",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2020-08-10",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2020-08-17",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2020-08-24",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2020-08-31",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2020-09-07",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2020-09-14",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2020-09-21",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2020-09-28",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2020-10-05",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2020-10-12",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2020-10-19",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2020-10-26",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2020-11-02",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2020-11-09",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2020-11-16",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2020-11-23",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2020-11-30",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2020-12-07",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2020-12-14",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2020-12-21",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2020-12-28",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2021-01-04",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2021-01-11",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2021-01-18",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2021-01-25",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2021-02-01",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2021-02-08",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2021-02-15",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2021-02-22",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2021-03-01",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2021-03-08",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2021-03-15",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2021-03-22",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2021-03-29",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2021-04-05",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2021-04-12",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2021-04-19",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2021-04-26",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2021-05-03",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-05-10",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-05-17",
+   "commits": 19,
+   "added": 760,
+   "deleted": 285
+  },
+  {
+   "week": "2021-05-24",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-05-31",
+   "commits": 20,
+   "added": 800,
+   "deleted": 300
+  },
+  {
+   "week": "2021-06-07",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-06-14",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-06-21",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-06-28",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-07-05",
+   "commits": 20,
+   "added": 800,
+   "deleted": 300
+  },
+  {
+   "week": "2021-07-12",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-07-19",
+   "commits": 23,
+   "added": 920,
+   "deleted": 345
+  },
+  {
+   "week": "2021-07-26",
+   "commits": 21,
+   "added": 840,
+   "deleted": 315
+  },
+  {
+   "week": "2021-08-02",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-08-09",
+   "commits": 19,
+   "added": 760,
+   "deleted": 285
+  },
+  {
+   "week": "2021-08-16",
+   "commits": 20,
+   "added": 800,
+   "deleted": 300
+  },
+  {
+   "week": "2021-08-23",
+   "commits": 20,
+   "added": 800,
+   "deleted": 300
+  },
+  {
+   "week": "2021-08-30",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-09-06",
+   "commits": 23,
+   "added": 920,
+   "deleted": 345
+  },
+  {
+   "week": "2021-09-13",
+   "commits": 23,
+   "added": 920,
+   "deleted": 345
+  },
+  {
+   "week": "2021-09-20",
+   "commits": 20,
+   "added": 800,
+   "deleted": 300
+  },
+  {
+   "week": "2021-09-27",
+   "commits": 20,
+   "added": 800,
+   "deleted": 300
+  },
+  {
+   "week": "2021-10-04",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-10-11",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-10-18",
+   "commits": 20,
+   "added": 800,
+   "deleted": 300
+  },
+  {
+   "week": "2021-10-25",
+   "commits": 19,
+   "added": 760,
+   "deleted": 285
+  },
+  {
+   "week": "2021-11-01",
+   "commits": 22,
+   "added": 880,
+   "deleted": 330
+  },
+  {
+   "week": "2021-11-08",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-11-15",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-11-22",
+   "commits": 23,
+   "added": 920,
+   "deleted": 345
+  },
+  {
+   "week": "2021-11-29",
+   "commits": 21,
+   "added": 840,
+   "deleted": 315
+  },
+  {
+   "week": "2021-12-06",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-12-13",
+   "commits": 21,
+   "added": 840,
+   "deleted": 315
+  },
+  {
+   "week": "2021-12-20",
+   "commits": 18,
+   "added": 720,
+   "deleted": 270
+  },
+  {
+   "week": "2021-12-27",
+   "commits": 21,
+   "added": 840,
+   "deleted": 315
+  },
+  {
+   "week": "2022-01-03",
+   "commits": 23,
+   "added": 920,
+   "deleted": 345
+  },
+  {
+   "week": "2022-01-10",
+   "commits": 23,
+   "added": 920,
+   "deleted": 345
+  },
+  {
+   "week": "2022-01-17",
+   "commits": 22,
+   "added": 880,
+   "deleted": 330
+  },
+  {
+   "week": "2022-01-24",
+   "commits": 19,
+   "added": 760,
+   "deleted": 285
+  },
+  {
+   "week": "2022-01-31",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2022-02-07",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-02-14",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-02-21",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2022-02-28",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-03-07",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-03-14",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-03-21",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-03-28",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-04-04",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-04-11",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-04-18",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-04-25",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-05-02",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-05-09",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2022-05-16",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2022-05-23",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2022-05-30",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2022-06-06",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-06-13",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-06-20",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-06-27",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-07-04",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2022-07-11",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-07-18",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-07-25",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-08-01",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2022-08-08",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-08-15",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-08-22",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-08-29",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-09-05",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2022-09-12",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-09-19",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-09-26",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2022-10-03",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2022-10-10",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-10-17",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2022-10-24",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2022-10-31",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2022-11-07",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-11-14",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-11-21",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2022-11-28",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-12-05",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-12-12",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2022-12-19",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2022-12-26",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2023-01-02",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2023-01-09",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2023-01-16",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2023-01-23",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2023-01-30",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2023-02-06",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2023-02-13",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2023-02-20",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2023-02-27",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2023-03-06",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2023-03-13",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2023-03-20",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2023-03-27",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2023-04-03",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2023-04-10",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2023-04-17",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2023-04-24",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2023-05-01",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2023-05-08",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2023-05-15",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2023-05-22",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2023-05-29",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2023-06-05",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2023-06-12",
+   "commits": 12,
+   "added": 480,
+   "deleted": 180
+  },
+  {
+   "week": "2023-06-19",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2023-06-26",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2023-07-03",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2023-07-10",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2023-07-17",
+   "commits": 11,
+   "added": 440,
+   "deleted": 165
+  },
+  {
+   "week": "2023-07-24",
+   "commits": 9,
+   "added": 360,
+   "deleted": 135
+  },
+  {
+   "week": "2023-07-31",
+   "commits": 10,
+   "added": 400,
+   "deleted": 150
+  },
+  {
+   "week": "2023-08-07",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2023-08-14",
+   "commits": 13,
+   "added": 520,
+   "deleted": 195
+  },
+  {
+   "week": "2023-08-21",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2023-08-28",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2023-09-04",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2023-09-11",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2023-09-18",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2023-09-25",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2023-10-02",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2023-10-09",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2023-10-16",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2023-10-23",
+   "commits": 3,
+   "added": 120,
+   "deleted": 45
+  },
+  {
+   "week": "2023-10-30",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2023-11-06",
+   "commits": 4,
+   "added": 160,
+   "deleted": 60
+  },
+  {
+   "week": "2023-11-13",
+   "commits": 3,
+   "added": 120,
+   "deleted": 45
+  },
+  {
+   "week": "2023-11-20",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2023-11-27",
+   "commits": 4,
+   "added": 160,
+   "deleted": 60
+  },
+  {
+   "week": "2023-12-04",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2023-12-11",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2023-12-18",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2023-12-25",
+   "commits": 4,
+   "added": 160,
+   "deleted": 60
+  },
+  {
+   "week": "2024-01-01",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-01-08",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-01-15",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2024-01-22",
+   "commits": 3,
+   "added": 120,
+   "deleted": 45
+  },
+  {
+   "week": "2024-01-29",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-02-05",
+   "commits": 4,
+   "added": 160,
+   "deleted": 60
+  },
+  {
+   "week": "2024-02-12",
+   "commits": 4,
+   "added": 160,
+   "deleted": 60
+  },
+  {
+   "week": "2024-02-19",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2024-02-26",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-03-04",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-03-11",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2024-03-18",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2024-03-25",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2024-04-01",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-04-08",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-04-15",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-04-22",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2024-04-29",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2024-05-06",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-05-13",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2024-05-20",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2024-05-27",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2024-06-03",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2024-06-10",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2024-06-17",
+   "commits": 4,
+   "added": 160,
+   "deleted": 60
+  },
+  {
+   "week": "2024-06-24",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  },
+  {
+   "week": "2024-07-01",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2024-07-08",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2024-07-15",
+   "commits": 3,
+   "added": 120,
+   "deleted": 45
+  },
+  {
+   "week": "2024-07-22",
+   "commits": 3,
+   "added": 120,
+   "deleted": 45
+  },
+  {
+   "week": "2024-07-29",
+   "commits": 5,
+   "added": 200,
+   "deleted": 75
+  },
+  {
+   "week": "2024-08-05",
+   "commits": 3,
+   "added": 120,
+   "deleted": 45
+  },
+  {
+   "week": "2024-08-12",
+   "commits": 4,
+   "added": 160,
+   "deleted": 60
+  },
+  {
+   "week": "2024-08-19",
+   "commits": 3,
+   "added": 120,
+   "deleted": 45
+  },
+  {
+   "week": "2024-08-26",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2024-09-02",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2024-09-09",
+   "commits": 8,
+   "added": 320,
+   "deleted": 120
+  },
+  {
+   "week": "2024-09-16",
+   "commits": 3,
+   "added": 120,
+   "deleted": 45
+  },
+  {
+   "week": "2024-09-23",
+   "commits": 7,
+   "added": 280,
+   "deleted": 105
+  },
+  {
+   "week": "2024-09-30",
+   "commits": 6,
+   "added": 240,
+   "deleted": 90
+  }
+ ],
+ "layers": {
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "series": [
+   {
+    "date": "2019-06-01",
+    "counts": {
+     "2019": 865
+    }
+   },
+   {
+    "date": "2020-06-01",
+    "counts": {
+     "2019": 830,
+     "2020": 902
+    }
+   },
+   {
+    "date": "2021-06-01",
+    "counts": {
+     "2019": 850,
+     "2020": 804,
+     "2021": 737
+    }
+   },
+   {
+    "date": "2022-06-01",
+    "counts": {
+     "2019": 713,
+     "2020": 708,
+     "2021": 885,
+     "2022": 998
+    }
+   },
+   {
+    "date": "2023-06-01",
+    "counts": {
+     "2019": 482,
+     "2020": 705,
+     "2021": 738,
+     "2022": 801,
+     "2023": 744
+    }
+   },
+   {
+    "date": "2024-06-01",
+    "counts": {
+     "2019": 471,
+     "2020": 575,
+     "2021": 593,
+     "2022": 745,
+     "2023": 815,
+     "2024": 982
+    }
+   },
+   {
+    "date": "2024-12-01",
+    "counts": {
+     "2019": 468,
+     "2020": 483,
+     "2021": 720,
+     "2022": 715,
+     "2023": 849,
+     "2024": 998
+    }
+   }
+  ]
+ },
+ "hotspots": [
+  {
+   "path": "src/core/engine.py",
+   "churn": 289,
+   "lines": 372,
+   "score": 99,
+   "commits": 64,
+   "authors": 2
+  },
+  {
+   "path": "src/core/parser.py",
+   "churn": 126,
+   "lines": 1609,
+   "score": 91,
+   "commits": 118,
+   "authors": 4
+  },
+  {
+   "path": "src/core/lexer.py",
+   "churn": 713,
+   "lines": 413,
+   "score": 87,
+   "commits": 25,
+   "authors": 6
+  },
+  {
+   "path": "src/api/routes.py",
+   "churn": 557,
+   "lines": 963,
+   "score": 79,
+   "commits": 48,
+   "authors": 4
+  },
+  {
+   "path": "src/api/auth.py",
+   "churn": 395,
+   "lines": 480,
+   "score": 74,
+   "commits": 16,
+   "authors": 6
+  },
+  {
+   "path": "src/db/models.py",
+   "churn": 49,
+   "lines": 829,
+   "score": 68,
+   "commits": 75,
+   "authors": 4
+  },
+  {
+   "path": "src/db/migrate.py",
+   "churn": 750,
+   "lines": 982,
+   "score": 64,
+   "commits": 54,
+   "authors": 3
+  },
+  {
+   "path": "src/ui/app.js",
+   "churn": 668,
+   "lines": 1139,
+   "score": 56,
+   "commits": 70,
+   "authors": 1
+  },
+  {
+   "path": "src/ui/store.js",
+   "churn": 837,
+   "lines": 311,
+   "score": 51,
+   "commits": 117,
+   "authors": 1
+  },
+  {
+   "path": "src/utils/text.py",
+   "churn": 301,
+   "lines": 252,
+   "score": 44,
+   "commits": 10,
+   "authors": 2
+  },
+  {
+   "path": "tests/test_engine.py",
+   "churn": 803,
+   "lines": 633,
+   "score": 39,
+   "commits": 109,
+   "authors": 4
+  },
+  {
+   "path": "tests/test_api.py",
+   "churn": 868,
+   "lines": 1464,
+   "score": 32,
+   "commits": 56,
+   "authors": 2
+  },
+  {
+   "path": "docs/index.md",
+   "churn": 557,
+   "lines": 1178,
+   "score": 24,
+   "commits": 68,
+   "authors": 6
+  },
+  {
+   "path": "setup.py",
+   "churn": 121,
+   "lines": 749,
+   "score": 20,
+   "commits": 12,
+   "authors": 6
+  },
+  {
+   "path": "README.md",
+   "churn": 465,
+   "lines": 455,
+   "score": 16,
+   "commits": 39,
+   "authors": 1
+  },
+  {
+   "path": "src/legacy/old_io.py",
+   "churn": 120,
+   "lines": 1379,
+   "score": 8,
+   "commits": 15,
+   "authors": 5
+  }
+ ],
+ "coupling": [
+  {
+   "a": "src/core/engine.py",
+   "b": "src/core/parser.py",
+   "together": 17,
+   "confidence": 0.34
+  },
+  {
+   "a": "src/core/engine.py",
+   "b": "src/core/lexer.py",
+   "together": 10,
+   "confidence": 0.59
+  },
+  {
+   "a": "src/core/parser.py",
+   "b": "src/core/lexer.py",
+   "together": 24,
+   "confidence": 0.95
+  },
+  {
+   "a": "src/api/routes.py",
+   "b": "src/api/auth.py",
+   "together": 29,
+   "confidence": 0.9
+  },
+  {
+   "a": "src/api/routes.py",
+   "b": "src/db/models.py",
+   "together": 20,
+   "confidence": 0.7
+  },
+  {
+   "a": "src/db/models.py",
+   "b": "src/db/migrate.py",
+   "together": 5,
+   "confidence": 0.64
+  },
+  {
+   "a": "src/ui/app.js",
+   "b": "src/ui/store.js",
+   "together": 18,
+   "confidence": 0.91
+  },
+  {
+   "a": "src/core/engine.py",
+   "b": "tests/test_engine.py",
+   "together": 13,
+   "confidence": 0.47
+  },
+  {
+   "a": "src/api/routes.py",
+   "b": "tests/test_api.py",
+   "together": 14,
+   "confidence": 0.43
+  },
+  {
+   "a": "src/db/models.py",
+   "b": "src/utils/text.py",
+   "together": 22,
+   "confidence": 0.71
+  },
+  {
+   "a": "src/core/parser.py",
+   "b": "tests/test_engine.py",
+   "together": 36,
+   "confidence": 0.79
+  },
+  {
+   "a": "docs/index.md",
+   "b": "setup.py",
+   "together": 21,
+   "confidence": 0.59
+  },
+  {
+   "a": "src/ui/store.js",
+   "b": "src/api/routes.py",
+   "together": 14,
+   "confidence": 0.48
+  }
+ ],
+ "ownership": {
+  "bus_factor": 2,
+  "authors": [
+   {
+    "name": "Ayşe Demir",
+    "commits": 420,
+    "added": 31000,
+    "deleted": 9000,
+    "share": 0.46,
+    "files_owned": 22
+   },
+   {
+    "name": "Mehmet Kaya",
+    "commits": 260,
+    "added": 18000,
+    "deleted": 6000,
+    "share": 0.28,
+    "files_owned": 14
+   },
+   {
+    "name": "Zeynep Arslan",
+    "commits": 120,
+    "added": 9000,
+    "deleted": 2500,
+    "share": 0.14,
+    "files_owned": 9
+   },
+   {
+    "name": "Can Yıldız",
+    "commits": 60,
+    "added": 4000,
+    "deleted": 1200,
+    "share": 0.07,
+    "files_owned": 5
+   },
+   {
+    "name": "Elif Şahin",
+    "commits": 30,
+    "added": 1500,
+    "deleted": 400,
+    "share": 0.05,
+    "files_owned": 3
+   }
+  ],
+  "files": [
+   {
+    "path": "src/core/engine.py",
+    "owner": "Ayşe Demir",
+    "share": 0.85
+   },
+   {
+    "path": "src/core/parser.py",
+    "owner": "Mehmet Kaya",
+    "share": 0.95
+   },
+   {
+    "path": "src/core/lexer.py",
+    "owner": "Zeynep Arslan",
+    "share": 0.47
+   },
+   {
+    "path": "src/api/routes.py",
+    "owner": "Can Yıldız",
+    "share": 0.46
+   },
+   {
+    "path": "src/api/auth.py",
+    "owner": "Elif Şahin",
+    "share": 0.7
+   },
+   {
+    "path": "src/db/models.py",
+    "owner": "Ayşe Demir",
+    "share": 0.94
+   },
+   {
+    "path": "src/db/migrate.py",
+    "owner": "Mehmet Kaya",
+    "share": 0.71
+   },
+   {
+    "path": "src/ui/app.js",
+    "owner": "Zeynep Arslan",
+    "share": 0.57
+   },
+   {
+    "path": "src/ui/store.js",
+    "owner": "Can Yıldız",
+    "share": 0.67
+   },
+   {
+    "path": "src/utils/text.py",
+    "owner": "Elif Şahin",
+    "share": 0.78
+   },
+   {
+    "path": "tests/test_engine.py",
+    "owner": "Ayşe Demir",
+    "share": 0.78
+   },
+   {
+    "path": "tests/test_api.py",
+    "owner": "Mehmet Kaya",
+    "share": 0.78
+   },
+   {
+    "path": "docs/index.md",
+    "owner": "Zeynep Arslan",
+    "share": 0.72
+   },
+   {
+    "path": "setup.py",
+    "owner": "Can Yıldız",
+    "share": 0.89
+   },
+   {
+    "path": "README.md",
+    "owner": "Elif Şahin",
+    "share": 0.94
+   },
+   {
+    "path": "src/legacy/old_io.py",
+    "owner": "Ayşe Demir",
+    "share": 0.6
+   }
+  ]
+ },
+ "fossils": [
+  {
+   "path": "src/core/engine.py",
+   "oldest_line_date": "2019-01-10",
+   "median_age_days": 900,
+   "lines": 150
+  },
+  {
+   "path": "src/core/parser.py",
+   "oldest_line_date": "2020-02-11",
+   "median_age_days": 830,
+   "lines": 157
+  },
+  {
+   "path": "src/core/lexer.py",
+   "oldest_line_date": "2021-03-12",
+   "median_age_days": 760,
+   "lines": 215
+  },
+  {
+   "path": "src/api/routes.py",
+   "oldest_line_date": "2019-04-13",
+   "median_age_days": 690,
+   "lines": 141
+  },
+  {
+   "path": "src/api/auth.py",
+   "oldest_line_date": "2020-05-14",
+   "median_age_days": 620,
+   "lines": 365
+  },
+  {
+   "path": "src/db/models.py",
+   "oldest_line_date": "2021-06-15",
+   "median_age_days": 550,
+   "lines": 111
+  },
+  {
+   "path": "src/db/migrate.py",
+   "oldest_line_date": "2019-07-16",
+   "median_age_days": 480,
+   "lines": 247
+  },
+  {
+   "path": "src/ui/app.js",
+   "oldest_line_date": "2020-08-17",
+   "median_age_days": 410,
+   "lines": 217
+  }
+ ],
+ "pulse": [
+  [
+   0,
+   6,
+   1,
+   0,
+   0,
+   5,
+   5,
+   2,
+   3,
+   5,
+   1,
+   2,
+   21,
+   26,
+   12,
+   27,
+   16,
+   21,
+   9,
+   4,
+   1,
+   5,
+   2,
+   0
+  ],
+  [
+   3,
+   1,
+   1,
+   2,
+   3,
+   0,
+   2,
+   2,
+   2,
+   17,
+   10,
+   7,
+   1,
+   30,
+   28,
+   9,
+   6,
+   11,
+   5,
+   0,
+   2,
+   3,
+   0,
+   3
+  ],
+  [
+   2,
+   4,
+   5,
+   1,
+   1,
+   4,
+   6,
+   0,
+   0,
+   8,
+   26,
+   2,
+   4,
+   12,
+   18,
+   1,
+   12,
+   0,
+   9,
+   2,
+   5,
+   1,
+   0,
+   4
+  ],
+  [
+   4,
+   6,
+   6,
+   1,
+   5,
+   5,
+   6,
+   4,
+   3,
+   24,
+   10,
+   23,
+   15,
+   4,
+   9,
+   23,
+   19,
+   20,
+   4,
+   0,
+   6,
+   6,
+   5,
+   4
+  ],
+  [
+   5,
+   3,
+   5,
+   5,
+   6,
+   4,
+   1,
+   4,
+   6,
+   16,
+   18,
+   26,
+   26,
+   25,
+   0,
+   26,
+   21,
+   18,
+   25,
+   5,
+   5,
+   5,
+   5,
+   1
+  ],
+  [
+   0,
+   0,
+   0,
+   1,
+   5,
+   2,
+   0,
+   3,
+   6,
+   3,
+   4,
+   0,
+   5,
+   0,
+   5,
+   4,
+   5,
+   1,
+   3,
+   2,
+   0,
+   3,
+   6,
+   0
+  ],
+  [
+   5,
+   4,
+   4,
+   0,
+   5,
+   4,
+   0,
+   5,
+   5,
+   3,
+   2,
+   6,
+   0,
+   6,
+   2,
+   1,
+   5,
+   6,
+   1,
+   1,
+   5,
+   5,
+   3,
+   3
+  ]
+ ],
+ "story": [
+  "ornek-proje, 2019'da başlayan ve 890 commit biriktiren bir kod tabanı.",
+  "En yoğun dönem 2020-2021 arasındaki Büyük Genişleme oldu.",
+  "Bilgi iki kişide toplanmış durumda: bus factor 2.",
+  "src/core/engine.py en çok aşınan dosya."
+ ]
+}

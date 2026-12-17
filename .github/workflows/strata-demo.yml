@@ -1,0 +1,30 @@
+name: Strata demo
+
+# Runs the composite action from this repository (uses: ./) on its own history.
+# In your own repository, use: uses: atg06/strata@v2
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  strata:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository (full history)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Strata
+        uses: ./
+        with:
+          path: "."
+          lang: "en"
+          # Set to a number such as "70" to fail the job below that health score.
+          fail-under: ""
+          output: "strata-report.html"
